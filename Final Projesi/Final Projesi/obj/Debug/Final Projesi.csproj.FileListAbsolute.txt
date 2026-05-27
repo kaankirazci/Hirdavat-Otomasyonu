@@ -1,0 +1,17 @@
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\bin\Debug\Final Projesi.exe.config
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\bin\Debug\Final Projesi.exe
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\bin\Debug\Final Projesi.pdb
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final Projesi.csproj.AssemblyReference.cache
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.LoginForm.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.AnaForm.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.RaporForm.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.SatisForm.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.TedarikciIslemForm.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.UrunForm.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.TedarikciForm.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.Properties.Resources.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final_Projesi.UrunIslemForm.resources
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final Projesi.csproj.GenerateResource.cache
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final Projesi.csproj.CoreCompileInputs.cache
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final Projesi.exe
+C:\Users\KAAN\source\repos\Final Projesi\Final Projesi\obj\Debug\Final Projesi.pdb
